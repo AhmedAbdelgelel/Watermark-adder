@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "watermark-print-pro"
+version = "1.0.0"
+description = "Desktop application for watermarking and printing PDF and DOCX documents"
+authors = [
+    { name = "WatermarkApp" },
+]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.5",
+    "PyMuPDF>=1.23",
+    "python-docx>=1.1",
+    "reportlab>=4.0",
+    "Pillow>=10.0",
+    "psutil>=5.9",
+    "pywin32>=306",
+    "structlog>=24.1",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.6",
+]
+
+[project.scripts]
+watermark-print-pro = "main:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
